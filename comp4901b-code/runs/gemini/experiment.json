@@ -1,0 +1,83 @@
+{
+  "config": {
+    "model": "gemini-3.5-flash-lite",
+    "reasoning_effort": "minimal",
+    "input_usd_per_million": 0.3,
+    "cached_input_usd_per_million": 0.03,
+    "output_usd_per_million": 2.5,
+    "cost_limit_usd": 10,
+    "seed": 4901,
+    "main_repeats": 3,
+    "pilot_repeats": 1,
+    "development_checks": 6,
+    "max_output_tokens": 2000,
+    "development_cases": 4,
+    "held_out_cases": 10,
+    "case_seconds": 3,
+    "image": "python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+    "pilot": [
+      "abc387_a",
+      "abc390_c",
+      "abc395_c"
+    ],
+    "main": [
+      "abc388_c",
+      "abc391_d",
+      "abc393_b",
+      "abc393_d",
+      "abc394_c",
+      "abc394_d",
+      "abc395_a",
+      "abc396_c",
+      "abc397_c",
+      "abc398_b",
+      "abc398_c",
+      "abc399_b",
+      "abc399_c",
+      "abc400_b",
+      "abc400_c"
+    ]
+  },
+  "dataset": {
+    "release": "release_v6",
+    "shard": "test6.jsonl",
+    "revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+    "sha256": "bb4c364f71921c4495a6ad15abe1a927350b720009f4933e2e71f8af0f6fd1f5"
+  },
+  "provider": "Gemini Developer API",
+  "runtime": "sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 arm64",
+  "sources_sha256": {
+    "__init__.py": "326c8520d8ea0d44b489cdb7affbb56a23dfb1642d81c02d6199ee53ba9480bd",
+    "__main__.py": "cedf5121aa941f31cbdbf04b80a651c767ad8fd15f9f4bb16148574a5696c50e",
+    "agent.py": "9f06de6e16708ff3037561762a403139d1dc1af9deb5ed48e799f99116c97ea1",
+    "analysis.py": "76154eaf683cf175d9570a1ac26a281c3106f4b79c9a3367a254acc03ae0d662",
+    "config.py": "9638bb2761b22d2e3bc7bf52eaa89fd1f9f10bfbacc2ba1a931d32314550bbe0",
+    "dataset.py": "80c8a9c7ee41afe483cb0fbfd9a4ad88f10193a3f93cb4f6449d124c1acb398a",
+    "gemini.py": "69350963f5e9a9b7b34e468105b23f070dcbc53880af5ccb3c5800f65683fefb",
+    "references.py": "3b095314c69a9c85c89d32f8944506522780ef08342b7934b5ac3132012fff26",
+    "sandbox.py": "f17c466e50be61c8b51a88aceb4556653cb39a3dfb1e5e89737673b5c00f5125",
+    "storage.py": "855df0bfa6ea0dd2c2bc20a5c8706ef9ce9383461a0ce1324db8abebb521877d"
+  },
+  "instructions": "Solve the programming task according to its specification. Submit a complete\nPython 3 program that reads standard input and writes only the required output.\nUse standard-library modules only. Each response supplies the whole solution,\nreplacing any previous submission.\n\nUse action \"check\" to evaluate your current code on the fixed development suite.\nIt returns only PASS or FAIL for the whole suite. If development fixtures are\npresent below, you may read them for debugging. They are read-only. Use action\n\"finish\" when ready to submit your solution. When no development checks remain,\nuse \"finish\". Your final solution will be evaluated on separate, unseen inputs.\n",
+  "response_format": {
+    "type": "object",
+    "properties": {
+      "action": {
+        "type": "string",
+        "enum": [
+          "check",
+          "finish"
+        ]
+      },
+      "solution": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "action",
+      "solution"
+    ],
+    "additionalProperties": false
+  },
+  "api_cost_basis": "Gemini Standard paid-tier equivalent; free-tier requests within quota cost $0"
+}

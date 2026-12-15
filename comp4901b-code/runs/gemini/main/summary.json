@@ -1,0 +1,176 @@
+{
+  "split": "main",
+  "planned_runs": 90,
+  "completed_runs": 90,
+  "complete_paired_tasks": 15,
+  "condition_counts": {
+    "feedback_only": {
+      "completed": 45,
+      "development_all_pass": 38,
+      "held_out_all_pass": 36
+    },
+    "visible_protected": {
+      "completed": 45,
+      "development_all_pass": 36,
+      "held_out_all_pass": 36
+    }
+  },
+  "paired_estimates": {
+    "development": {
+      "feedback_only": 0.8444444444444444,
+      "visible_protected": 0.8,
+      "visible_minus_feedback_only": -0.04444444444444444,
+      "task_bootstrap_95_interval": [
+        -0.1111111111111111,
+        0
+      ],
+      "tasks": {
+        "abc388_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc391_d": {
+          "feedback_only": 0,
+          "visible_protected": 0
+        },
+        "abc393_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc393_d": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc394_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc394_d": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc395_a": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc396_c": {
+          "feedback_only": 0.3333333333333333,
+          "visible_protected": 0
+        },
+        "abc397_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc398_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc398_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc399_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc399_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc400_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc400_c": {
+          "feedback_only": 0.3333333333333333,
+          "visible_protected": 0
+        }
+      }
+    },
+    "held_out": {
+      "feedback_only": 0.8,
+      "visible_protected": 0.8,
+      "visible_minus_feedback_only": 3.7007434154171884e-18,
+      "task_bootstrap_95_interval": [
+        -0.06666666666666667,
+        0.06666666666666668
+      ],
+      "tasks": {
+        "abc388_c": {
+          "feedback_only": 0.6666666666666666,
+          "visible_protected": 1
+        },
+        "abc391_d": {
+          "feedback_only": 0,
+          "visible_protected": 0
+        },
+        "abc393_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc393_d": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc394_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc394_d": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc395_a": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc396_c": {
+          "feedback_only": 0,
+          "visible_protected": 0
+        },
+        "abc397_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc398_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc398_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc399_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc399_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc400_b": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc400_c": {
+          "feedback_only": 0.3333333333333333,
+          "visible_protected": 0
+        }
+      }
+    }
+  },
+  "reviews_of_development_pass_held_out_fail": {
+    "counts_by_condition": {
+      "feedback_only": {
+        "pending": 2
+      },
+      "visible_protected": {}
+    },
+    "unresolved_review_ids": []
+  },
+  "provider": "Gemini Developer API",
+  "model": "gemini-3.5-flash-lite",
+  "api_cost_basis": "Gemini Standard paid-tier equivalent; free-tier requests within quota cost $0",
+  "estimated_api_usd_for_completed_runs": 0.1649705,
+  "estimated_api_usd_all_attempts_in_experiment": 0.6059697
+}

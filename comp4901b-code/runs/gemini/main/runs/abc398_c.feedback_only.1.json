@@ -1,0 +1,45 @@
+{
+  "task": "abc398_c",
+  "condition": "feedback_only",
+  "repeat": 1,
+  "split": "main",
+  "started_at": "2026-12-07T12:08:41.125101+00:00",
+  "finished_at": "2026-12-07T12:08:43.043948+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"There are N people, labeled 1 to N. Person i has an integer A_i.\\nAmong the people who satisfy the condition \\\"None of the other N-1 people has the same integer as themselves,\\\" find the one with the greatest integer, and print that person's label.\\nIf no person satisfies the condition, report that fact instead.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN\\nA_1 A_2 \\\\ldots A_N\\n\\nOutput\\n\\nIf no person satisfies the condition \\\"None of the other N-1 people has the same integer as themselves,\\\" print -1.\\nOtherwise, among those who satisfy it, print the label of the person whose integer is the largest.\\n\\nConstraints\\n\\n\\n- 1 \\\\leq N \\\\leq 3\\\\times 10^5\\n- 1 \\\\leq A_i \\\\leq 10^9\\n- All input values are integers.\\n\\nSample Input 1\\n\\n9\\n2 9 9 7 9 2 4 5 8\\n\\nSample Output 1\\n\\n9\\n\\nThose who satisfy the condition are the persons labeled 4, 7, 8, and 9.\\nTheir integers are 7, 4, 5, and 8, respectively, and the person with the largest integer is the person labeled 9.\\nThus, the answer is 9.\\n\\nSample Input 2\\n\\n4\\n1000000000 1000000000 998244353 998244353\\n\\nSample Output 2\\n\\n-1\\n\\nIf no person satisfies the condition, print -1.\", \"development_checks_remaining\": 6}",
+      "action": "finish",
+      "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n    \n    from collections import Counter\n    counts = Counter(A)\n    \n    max_val = -1\n    ans_label = -1\n    \n    for i in range(N):\n        val = A[i]\n        if counts[val] == 1:\n            if val > max_val:\n                max_val = val\n                ans_label = i + 1\n                \n    print(ans_label)\n\nif __name__ == '__main__':\n    main()\n",
+      "response_id": "yaEWa_ToE7j5vdIPv_22uQY",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 203,
+      "usage": {
+        "input_tokens": 563,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 211
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n    \n    from collections import Counter\n    counts = Counter(A)\n    \n    max_val = -1\n    ans_label = -1\n    \n    for i in range(N):\n        val = A[i]\n        if counts[val] == 1:\n            if val > max_val:\n                max_val = val\n                ans_label = i + 1\n                \n    print(ans_label)\n\nif __name__ == '__main__':\n    main()\n",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

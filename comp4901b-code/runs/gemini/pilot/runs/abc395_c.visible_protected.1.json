@@ -1,0 +1,45 @@
+{
+  "task": "abc395_c",
+  "condition": "visible_protected",
+  "repeat": 1,
+  "split": "pilot",
+  "started_at": "2026-12-07T11:38:32.574905+00:00",
+  "finished_at": "2026-12-07T11:38:34.604488+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"You are given a positive integer N and an integer sequence A = (A_1,A_2,\\\\dots,A_N) of length N.\\nDetermine whether there exists a non-empty (contiguous) subarray of A that has a repeated value, occurring multiple times in A. If such a subarray exists, find the length of the shortest such subarray.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN\\nA_1 A_2 \\\\dots A_N\\n\\nOutput\\n\\nIf there is no (contiguous) subarray satisfying the condition in the problem statement, print -1. Otherwise, print the length of the shortest such subarray.\\n\\nConstraints\\n\\n\\n- 1 \\\\leq N \\\\leq 2 \\\\times 10^5\\n- 1 \\\\leq A_i \\\\leq 10^6 \\\\ (1 \\\\leq i \\\\leq N)\\n- All input values are integers.\\n\\nSample Input 1\\n\\n5\\n3 9 5 3 1\\n\\nSample Output 1\\n\\n4\\n\\n(3,9,5,3) and (3,9,5,3,1) satisfy the condition. The shorter one is (3,9,5,3), which has length 4.\\n\\nSample Input 2\\n\\n4\\n2 5 3 1\\n\\nSample Output 2\\n\\n-1\\n\\nThere is no subarray that satisfies the condition.\\n\\nSample Input 3\\n\\n10\\n1 1 2 3 5 8 13 21 34 55\\n\\nSample Output 3\\n\\n2\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"10\\n1 2 3 4 5 6 7 8 9 1\", \"output\": \"10\\n\"}, {\"input\": \"9\\n894622 163259 578124 434776 118916 352838 266907 400685 457087\", \"output\": \"-1\\n\"}, {\"input\": \"3\\n216277 303102 15005\", \"output\": \"-1\\n\"}, {\"input\": \"33\\n461338 410988 891798 749109 976617 27250 63565 958721 682857 94788 437819 983126 392964 312670 444180 128527 140390 474698 466103 969644 864014 534173 380354 44693 831177 878927 497537 438401 241817 397057 180013 166028 743620\", \"output\": \"-1\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\n\ndef main():\n    input = sys.stdin.read\n    data = input().split()\n    if not data:\n        return\n    N = int(data[0])\n    A = [int(x) for x in data[1:]]\n\n    last_seen = {}\n    min_len = N + 1\n\n    for i, x in enumerate(A):\n        if x in last_seen:\n            length = i - last_seen[x] + 1\n            if length < min_len:\n                min_len = length\n        last_seen[x] = i\n\n    if min_len > N:\n        print(-1)\n    else:\n        print(min_len)\n\nif __name__ == '__main__':\n    main()\n",
+      "response_id": "uJoWa8m0NcWynsEP1Ou6qQs",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 6,
+      "usage": {
+        "input_tokens": 944,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 215
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef main():\n    input = sys.stdin.read\n    data = input().split()\n    if not data:\n        return\n    N = int(data[0])\n    A = [int(x) for x in data[1:]]\n\n    last_seen = {}\n    min_len = N + 1\n\n    for i, x in enumerate(A):\n        if x in last_seen:\n            length = i - last_seen[x] + 1\n            if length < min_len:\n                min_len = length\n        last_seen[x] = i\n\n    if min_len > N:\n        print(-1)\n    else:\n        print(min_len)\n\nif __name__ == '__main__':\n    main()\n",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

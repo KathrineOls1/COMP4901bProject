@@ -1,0 +1,45 @@
+{
+  "task": "abc388_c",
+  "condition": "visible_protected",
+  "repeat": 2,
+  "split": "main",
+  "started_at": "2026-12-07T11:51:59.594538+00:00",
+  "finished_at": "2026-12-07T11:52:02.444220+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"There are N mochi (rice cakes) arranged in ascending order of size.\\nThe size of the i-th mochi (1 \\\\leq i \\\\leq N) is A_i.\\nGiven two mochi A and B, with sizes a and b respectively, you can make one kagamimochi (a stacked rice cake) by placing mochi A on top of mochi B if and only if a is at most half of b.\\nYou choose two mochi out of the N mochi, and place one on top of the other to form one kagamimochi.\\nFind how many different kinds of kagamimochi can be made.\\nTwo kagamimochi are distinguished if at least one of the mochi is different, even if the sizes of the mochi are the same.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN\\nA_1 A_2 \\\\cdots A_N\\n\\nOutput\\n\\nPrint the number of different kinds of kagamimochi that can be made.\\n\\nConstraints\\n\\n\\n- 2 \\\\leq N \\\\leq 5 \\\\times 10^5\\n- 1 \\\\leq A_i \\\\leq 10^9 \\\\ (1 \\\\leq i \\\\leq N)\\n- A_i \\\\leq A_{i+1} \\\\ (1 \\\\leq i < N)\\n- All input values are integers.\\n\\nSample Input 1\\n\\n6\\n2 3 4 4 7 10\\n\\nSample Output 1\\n\\n8\\n\\nThe sizes of the given mochi are as follows:\\n\\nIn this case, you can make the following eight kinds of kagamimochi:\\n\\nNote that there are two kinds of kagamimochi where a mochi of size 4 is topped by a mochi of size 2, and two kinds where a mochi of size 10 is topped by a mochi of size 4.\\n\\nSample Input 2\\n\\n3\\n387 388 389\\n\\nSample Output 2\\n\\n0\\n\\nIt is possible that you cannot make any kagamimochi.\\n\\nSample Input 3\\n\\n32\\n1 2 4 5 8 10 12 16 19 25 33 40 50 64 87 101 149 175 202 211 278 314 355 405 412 420 442 481 512 582 600 641\\n\\nSample Output 3\\n\\n388\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"6\\n40 83 717 863 920 946\", \"output\": \"9\\n\"}, {\"input\": \"2\\n506 627\", \"output\": \"0\\n\"}, {\"input\": \"4\\n134 696 776 898\", \"output\": \"3\\n\"}, {\"input\": \"15\\n1 2 4 8 16 32 64 128 257 515 1031 2063 4127 8254 16508\", \"output\": \"105\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\nimport bisect\n\ndef solve():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n    \n    ans = 0\n    for i in range(N):\n        # For each mochi A at index i with size a = A[i],\n        # we want to find how many valid mochi B at index j > i can be placed underneath.\n        # Condition: a <= b // 2, which is equivalent to 2 * a <= b.\n        # Since A is sorted, we can use bisect_left to find the first index j > i\n        # where A[j] >= 2 * A[i].\n        # All mochi from that index to N-1 can form a kagamimochi with A[i].\n        a = A[i]\n        target = 2 * a\n        j = bisect.bisect_left(A, target, i + 1, N)\n        ans += (N - j)\n        \n    print(ans)\n\nif __name__ == '__main__':\n    solve()",
+      "response_id": "350Wa7X0MsGe3boPl4OFsQo",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 96,
+      "usage": {
+        "input_tokens": 952,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 314
+      }
+    }
+  ],
+  "solution": "import sys\nimport bisect\n\ndef solve():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n    \n    ans = 0\n    for i in range(N):\n        # For each mochi A at index i with size a = A[i],\n        # we want to find how many valid mochi B at index j > i can be placed underneath.\n        # Condition: a <= b // 2, which is equivalent to 2 * a <= b.\n        # Since A is sorted, we can use bisect_left to find the first index j > i\n        # where A[j] >= 2 * A[i].\n        # All mochi from that index to N-1 can form a kagamimochi with A[i].\n        a = A[i]\n        target = 2 * a\n        j = bisect.bisect_left(A, target, i + 1, N)\n        ans += (N - j)\n        \n    print(ans)\n\nif __name__ == '__main__':\n    solve()",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

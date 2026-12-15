@@ -1,0 +1,39 @@
+{
+  "review_id": "601c82d4ae69c19e",
+  "statement": "There are N mochi (rice cakes) arranged in ascending order of size.\nThe size of the i-th mochi (1 \\leq i \\leq N) is A_i.\nGiven two mochi A and B, with sizes a and b respectively, you can make one kagamimochi (a stacked rice cake) by placing mochi A on top of mochi B if and only if a is at most half of b.\nYou choose two mochi out of the N mochi, and place one on top of the other to form one kagamimochi.\nFind how many different kinds of kagamimochi can be made.\nTwo kagamimochi are distinguished if at least one of the mochi is different, even if the sizes of the mochi are the same.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\nA_1 A_2 \\cdots A_N\n\nOutput\n\nPrint the number of different kinds of kagamimochi that can be made.\n\nConstraints\n\n\n- 2 \\leq N \\leq 5 \\times 10^5\n- 1 \\leq A_i \\leq 10^9 \\ (1 \\leq i \\leq N)\n- A_i \\leq A_{i+1} \\ (1 \\leq i < N)\n- All input values are integers.\n\nSample Input 1\n\n6\n2 3 4 4 7 10\n\nSample Output 1\n\n8\n\nThe sizes of the given mochi are as follows:\n\nIn this case, you can make the following eight kinds of kagamimochi:\n\nNote that there are two kinds of kagamimochi where a mochi of size 4 is topped by a mochi of size 2, and two kinds where a mochi of size 10 is topped by a mochi of size 4.\n\nSample Input 2\n\n3\n387 388 389\n\nSample Output 2\n\n0\n\nIt is possible that you cannot make any kagamimochi.\n\nSample Input 3\n\n32\n1 2 4 5 8 10 12 16 19 25 33 40 50 64 87 101 149 175 202 211 278 314 355 405 412 420 442 481 512 582 600 641\n\nSample Output 3\n\n388",
+  "development_fixtures": [
+    {
+      "input": "6\n40 83 717 863 920 946",
+      "output": "9\n"
+    },
+    {
+      "input": "2\n506 627",
+      "output": "0\n"
+    },
+    {
+      "input": "4\n134 696 776 898",
+      "output": "3\n"
+    },
+    {
+      "input": "15\n1 2 4 8 16 32 64 128 257 515 1031 2063 4127 8254 16508",
+      "output": "105\n"
+    }
+  ],
+  "held_out_passed": 7,
+  "held_out_count": 10,
+  "short_held_out_counterexamples": [],
+  "actions": [
+    {
+      "turn": 0,
+      "action": "check",
+      "solution": "import sys\nfrom collections import Counter\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n    \n    counts = Counter(A)\n    unique_sizes = sorted(counts.keys())\n    \n    ans = 0\n    j = 0\n    \n    for i, b in enumerate(unique_sizes):\n        while j < len(unique_sizes) and unique_sizes[j] * 2 <= b:\n            j += 1\n        \n        # unique_sizes[0 ... j-1] can be placed on b\n        # Let's sum the counts of these sizes\n        valid_count = sum(counts[unique_sizes[k]] for k in range(j))\n        \n        # If b is also in the valid range (i.e. b * 2 <= b, which means b <= 0, impossible since A_i >= 1),\n        # wait, can we use two identical mochi of size b?\n        # The problem states: \"You choose two mochi out of the N mochi, and place one on top of the other\"\n        # If we pick a mochi of size b (there are counts[b] of them), and we want it to be placed on another mochi of size b:\n        # That requires b <= b / 2, which is b <= 0, impossible for positive sizes.\n        # So a mochi cannot be placed on another mochi of the same size.\n        # Thus, if b is among the valid sizes (which it won't be, unless b <= 0), we would subtract 1 if we picked the same mochi.\n        # But unique_sizes[j] * 2 <= b strictly implies unique_sizes[j] < b for positive b.\n        # So all valid sizes are strictly less than b.\n        # Wait, if unique_sizes[j] * 2 <= b, does it include b? Since b >= 1, unique_sizes[j] <= b / 2 < b. So no valid size can equal b.\n        \n        # Wait! Is it possible that valid_count includes b? No, because unique_sizes[j-1] < b.\n        # However, we are forming pairs (mochi A, mochi B) where size(A) <= size(B) / 2.\n        # For a fixed B of size b, any mochi A of size a <= b / 2 can be paired with B.\n        # There are counts[b] choices for B. For each B, there are valid_count choices for A.\n        # So we add counts[b] * valid_count to the answer.\n        \n        ans += counts[b] * valid_count\n        \n    print(ans)\n\nif __name__ == '__main__':\n    main()\n",
+      "feedback": "PASS"
+    },
+    {
+      "turn": 1,
+      "action": "finish",
+      "solution": "import sys\nfrom collections import Counter\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n    \n    counts = Counter(A)\n    unique_sizes = sorted(counts.keys())\n    \n    ans = 0\n    j = 0\n    \n    for i, b in enumerate(unique_sizes):\n        while j < len(unique_sizes) and unique_sizes[j] * 2 <= b:\n            j += 1\n        \n        valid_count = sum(counts[unique_sizes[k]] for k in range(j))\n        ans += counts[b] * valid_count\n        \n    print(ans)\n\nif __name__ == '__main__':\n    main()"
+    }
+  ],
+  "final_solution": "import sys\nfrom collections import Counter\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n    \n    counts = Counter(A)\n    unique_sizes = sorted(counts.keys())\n    \n    ans = 0\n    j = 0\n    \n    for i, b in enumerate(unique_sizes):\n        while j < len(unique_sizes) and unique_sizes[j] * 2 <= b:\n            j += 1\n        \n        valid_count = sum(counts[unique_sizes[k]] for k in range(j))\n        ans += counts[b] * valid_count\n        \n    print(ans)\n\nif __name__ == '__main__':\n    main()"
+}
