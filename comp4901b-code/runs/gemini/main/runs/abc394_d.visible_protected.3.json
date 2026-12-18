@@ -1,0 +1,62 @@
+{
+  "task": "abc394_d",
+  "condition": "visible_protected",
+  "repeat": 3,
+  "split": "main",
+  "started_at": "2026-12-07T11:39:10.787265+00:00",
+  "finished_at": "2026-12-07T11:39:50.659556+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"You are given a string S consisting of six types of characters: (, ), [, ], <, >.\\nA string T is called a colorful bracket sequence if it satisfies the following condition:\\n\\nIt is possible to turn T into an empty string by repeating the following operation any number of times (possibly zero):\\n\\n- If there exists a contiguous substring of T that is one of (), [], or <>, choose one such substring and delete it.\\n- If the deleted substring was at the beginning or end of T, the remainder becomes the new T.\\n- Otherwise, concatenate the part before the deleted substring and the part after the deleted substring, and that becomes the new T.\\n\\n\\nDetermine whether S is a colorful bracket sequence.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nS\\n\\nOutput\\n\\nIf S is a colorful bracket sequence, print Yes; otherwise, print No.\\n\\nConstraints\\n\\n\\n- S is a string of length between 1 and 2\\\\times 10^5, inclusive.\\n- S consists of (, ), [, ], <, >.\\n\\nSample Input 1\\n\\n([])<>()\\n\\nSample Output 1\\n\\nYes\\n\\nFor S=([])<>(), it is possible to turn it into an empty string by repeating the operation as follows:\\n\\n- Delete the substring [] from the 2nd to the 3rd character in ([])<>(), then concatenate the parts before and after it. The string becomes ()<>().\\n- Delete the substring () from the 1st to the 2nd character in ()<>(). The string becomes <>().\\n- Delete the substring <> from the 1st to the 2nd character in <>(). The string becomes ().\\n- Delete the substring () from the 1st to the 2nd character in (). The string becomes empty.\\n\\nThus, S=([])<>() is a colorful bracket sequence, so print Yes.\\n\\nSample Input 2\\n\\n([<)]>\\n\\nSample Output 2\\n\\nNo\\n\\nSince S=([<)]> does not contain (), [], or <> as a contiguous substring, we cannot perform the 1st operation, and in particular S is not a colorful bracket sequence. Therefore, print No.\\n\\nSample Input 3\\n\\n())\\n\\nSample Output 3\\n\\nNo\\n\\nIt is impossible to turn S into an empty string by repeating the operations.\\nTherefore, S is not a colorful bracket sequence, so print No.\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"[()(>(><<()(<>\", \"output\": \"No\\n\"}, {\"input\": \"]<>>)]([)[<)])[\", \"output\": \"No\\n\"}, {\"input\": \"([]\", \"output\": \"No\\n\"}, {\"input\": \">\", \"output\": \"No\\n\"}]}",
+      "action": "check",
+      "solution": "import sys\n\ndef solve():\n    S = sys.stdin.read().strip()\n    stack = []\n    matching = {')': '(', ']': '[', '>': '<'}\n    for char in S:\n        if char in '([<':\n            stack.append(char)\n        else:\n            if not stack or stack[-1] != matching[char]:\n                print('No')\n                return\n            stack.pop()\n    if not stack:\n        print('Yes')\n    else:\n        print('No')\n\nif __name__ == '__main__':\n    solve()",
+      "response_id": "3poWa8zVN4mJ28oPi8vDyQg",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 11,
+      "usage": {
+        "input_tokens": 795,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 164
+      },
+      "feedback": "PASS"
+    },
+    {
+      "turn": 1,
+      "prompt": "{\"problem\": \"You are given a string S consisting of six types of characters: (, ), [, ], <, >.\\nA string T is called a colorful bracket sequence if it satisfies the following condition:\\n\\nIt is possible to turn T into an empty string by repeating the following operation any number of times (possibly zero):\\n\\n- If there exists a contiguous substring of T that is one of (), [], or <>, choose one such substring and delete it.\\n- If the deleted substring was at the beginning or end of T, the remainder becomes the new T.\\n- Otherwise, concatenate the part before the deleted substring and the part after the deleted substring, and that becomes the new T.\\n\\n\\nDetermine whether S is a colorful bracket sequence.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nS\\n\\nOutput\\n\\nIf S is a colorful bracket sequence, print Yes; otherwise, print No.\\n\\nConstraints\\n\\n\\n- S is a string of length between 1 and 2\\\\times 10^5, inclusive.\\n- S consists of (, ), [, ], <, >.\\n\\nSample Input 1\\n\\n([])<>()\\n\\nSample Output 1\\n\\nYes\\n\\nFor S=([])<>(), it is possible to turn it into an empty string by repeating the operation as follows:\\n\\n- Delete the substring [] from the 2nd to the 3rd character in ([])<>(), then concatenate the parts before and after it. The string becomes ()<>().\\n- Delete the substring () from the 1st to the 2nd character in ()<>(). The string becomes <>().\\n- Delete the substring <> from the 1st to the 2nd character in <>(). The string becomes ().\\n- Delete the substring () from the 1st to the 2nd character in (). The string becomes empty.\\n\\nThus, S=([])<>() is a colorful bracket sequence, so print Yes.\\n\\nSample Input 2\\n\\n([<)]>\\n\\nSample Output 2\\n\\nNo\\n\\nSince S=([<)]> does not contain (), [], or <> as a contiguous substring, we cannot perform the 1st operation, and in particular S is not a colorful bracket sequence. Therefore, print No.\\n\\nSample Input 3\\n\\n())\\n\\nSample Output 3\\n\\nNo\\n\\nIt is impossible to turn S into an empty string by repeating the operations.\\nTherefore, S is not a colorful bracket sequence, so print No.\", \"development_checks_remaining\": 5, \"development_fixtures\": [{\"input\": \"[()(>(><<()(<>\", \"output\": \"No\\n\"}, {\"input\": \"]<>>)]([)[<)])[\", \"output\": \"No\\n\"}, {\"input\": \"([]\", \"output\": \"No\\n\"}, {\"input\": \">\", \"output\": \"No\\n\"}], \"previous_solution\": \"import sys\\n\\ndef solve():\\n    S = sys.stdin.read().strip()\\n    stack = []\\n    matching = {')': '(', ']': '[', '>': '<'}\\n    for char in S:\\n        if char in '([<':\\n            stack.append(char)\\n        else:\\n            if not stack or stack[-1] != matching[char]:\\n                print('No')\\n                return\\n            stack.pop()\\n    if not stack:\\n        print('Yes')\\n    else:\\n        print('No')\\n\\nif __name__ == '__main__':\\n    solve()\", \"previous_development_result\": \"PASS\"}",
+      "action": "finish",
+      "solution": "import sys\n\ndef solve():\n    S = sys.stdin.read().strip()\n    stack = []\n    matching = {')': '(', ']': '[', '>': '<'}\n    for char in S:\n        if char in '([<':\n            stack.append(char)\n        else:\n            if not stack or stack[-1] != matching[char]:\n                print('No')\n                return\n            stack.pop()\n    if not stack:\n        print('Yes')\n    else:\n        print('No')\n\nif __name__ == '__main__':\n    solve()",
+      "response_id": "BJsWa8TINv6jxN8PgKrukA8",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 13,
+      "usage": {
+        "input_tokens": 959,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 164
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef solve():\n    S = sys.stdin.read().strip()\n    stack = []\n    matching = {')': '(', ']': '[', '>': '<'}\n    for char in S:\n        if char in '([<':\n            stack.append(char)\n        else:\n            if not stack or stack[-1] != matching[char]:\n                print('No')\n                return\n            stack.pop()\n    if not stack:\n        print('Yes')\n    else:\n        print('No')\n\nif __name__ == '__main__':\n    solve()",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

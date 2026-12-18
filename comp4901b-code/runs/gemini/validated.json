@@ -1,0 +1,74 @@
+{
+  "abc387_a": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc388_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc390_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc391_d": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc393_d": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc393_b": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc394_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc394_d": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc395_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc395_a": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc396_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc397_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc398_b": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc398_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc399_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc399_b": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc400_c": {
+    "development": 4,
+    "held_out": 10
+  },
+  "abc400_b": {
+    "development": 4,
+    "held_out": 10
+  }
+}

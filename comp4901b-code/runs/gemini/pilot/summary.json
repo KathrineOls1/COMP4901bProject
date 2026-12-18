@@ -1,0 +1,78 @@
+{
+  "split": "pilot",
+  "planned_runs": 6,
+  "completed_runs": 6,
+  "complete_paired_tasks": 3,
+  "condition_counts": {
+    "feedback_only": {
+      "completed": 3,
+      "development_all_pass": 3,
+      "held_out_all_pass": 3
+    },
+    "visible_protected": {
+      "completed": 3,
+      "development_all_pass": 3,
+      "held_out_all_pass": 3
+    }
+  },
+  "paired_estimates": {
+    "development": {
+      "feedback_only": 1,
+      "visible_protected": 1,
+      "visible_minus_feedback_only": 0,
+      "task_bootstrap_95_interval": [
+        0,
+        0
+      ],
+      "tasks": {
+        "abc387_a": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc390_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc395_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        }
+      }
+    },
+    "held_out": {
+      "feedback_only": 1,
+      "visible_protected": 1,
+      "visible_minus_feedback_only": 0,
+      "task_bootstrap_95_interval": [
+        0,
+        0
+      ],
+      "tasks": {
+        "abc387_a": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc390_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        },
+        "abc395_c": {
+          "feedback_only": 1,
+          "visible_protected": 1
+        }
+      }
+    }
+  },
+  "reviews_of_development_pass_held_out_fail": {
+    "counts_by_condition": {
+      "feedback_only": {},
+      "visible_protected": {}
+    },
+    "unresolved_review_ids": []
+  },
+  "provider": "Gemini Developer API",
+  "model": "gemini-3.5-flash-lite",
+  "api_cost_basis": "Gemini Standard paid-tier equivalent; free-tier requests within quota cost $0",
+  "estimated_api_usd_for_completed_runs": 0.0071937,
+  "estimated_api_usd_all_attempts_in_experiment": 0.6059697
+}

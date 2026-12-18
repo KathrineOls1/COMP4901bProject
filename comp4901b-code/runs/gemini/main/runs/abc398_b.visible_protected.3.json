@@ -1,0 +1,45 @@
+{
+  "task": "abc398_b",
+  "condition": "visible_protected",
+  "repeat": 3,
+  "split": "main",
+  "started_at": "2026-12-07T12:05:21.575729+00:00",
+  "finished_at": "2026-12-07T12:05:23.814680+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"We have seven cards.  The i-th card (i=1,\\\\ldots,7) has an integer A_i written on it.\\nDetermine whether it is possible to choose five of them so that the chosen cards form a full house.\\nA set of five cards is called a full house if and only if the following conditions are satisfied:\\n\\n- For different integers x and y, there are three cards with x and two cards with y.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nA_1 A_2 A_3 A_4 A_5 A_6 A_7\\n\\nOutput\\n\\nIf a full house can be formed by choosing five cards, print Yes; otherwise, print No.\\n\\nConstraints\\n\\n\\n- A_i is an integer between 1 and 13, inclusive.\\n\\nSample Input 1\\n\\n1 4 1 4 2 1 3\\n\\nSample Output 1\\n\\nYes\\n\\nFor example, by choosing the cards (1,1,1,4,4), we can form a full house.\\n\\nSample Input 2\\n\\n11 12 13 10 13 12 11\\n\\nSample Output 2\\n\\nNo\\n\\nNo five cards chosen from the seven cards form a full house.\\n\\nSample Input 3\\n\\n7 7 7 7 7 7 7\\n\\nSample Output 3\\n\\nNo\\n\\nNote that five identical cards do not form a full house.\\n\\nSample Input 4\\n\\n13 13 1 1 7 4 13\\n\\nSample Output 4\\n\\nYes\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"1 1 2 2 2 2 3\", \"output\": \"Yes\\n\"}, {\"input\": \"2 5 2 3 5 1 4\", \"output\": \"No\\n\"}, {\"input\": \"13 13 13 13 13 13 13\", \"output\": \"No\\n\"}, {\"input\": \"4 3 2 3 3 5 2\", \"output\": \"Yes\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\nfrom collections import Counter\nfrom itertools import combinations\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    cards = [int(x) for x in input_data]\n    \n    for combo in combinations(cards, 5):\n        counts = Counter(combo)\n        values = sorted(counts.values(), reverse=True)\n        if values == [3, 2]:\n            print(\"Yes\")\n            return\n            \n    print(\"No\")\n\nif __name__ == '__main__':\n    main()\n",
+      "response_id": "AaEWa5PROKq1kdUPlrzmqAo",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 181,
+      "usage": {
+        "input_tokens": 680,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 170
+      }
+    }
+  ],
+  "solution": "import sys\nfrom collections import Counter\nfrom itertools import combinations\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    cards = [int(x) for x in input_data]\n    \n    for combo in combinations(cards, 5):\n        counts = Counter(combo)\n        values = sorted(counts.values(), reverse=True)\n        if values == [3, 2]:\n            print(\"Yes\")\n            return\n            \n    print(\"No\")\n\nif __name__ == '__main__':\n    main()\n",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

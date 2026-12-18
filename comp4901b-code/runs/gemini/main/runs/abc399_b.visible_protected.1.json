@@ -1,0 +1,45 @@
+{
+  "task": "abc399_b",
+  "condition": "visible_protected",
+  "repeat": 1,
+  "split": "main",
+  "started_at": "2026-12-07T11:52:53.808029+00:00",
+  "finished_at": "2026-12-07T11:52:55.631230+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"N people labeled from 1 to N participated in a certain contest. The score of person i (1 \\\\leq i \\\\leq N) was P_i.\\nIn this contest, the rank of each of the N people is determined by the following procedure:\\n\\n- Prepare a variable r, and initialize r = 1. Initially, the ranks of the N people are all undetermined.\\n- Repeat the following operation until the ranks of all N people are determined:\\n- Let x be the maximum score among the people whose ranks are currently undetermined, and let k be the number of people whose score is x. Determine the rank of those k people with score x to be r, and then add k to r.\\n\\n\\n\\nPrint the rank of each of the N people.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN\\nP_1 P_2 \\\\dots P_N\\n\\nOutput\\n\\nPrint N lines. The i-th line (1 \\\\leq i \\\\leq N) should contain the rank of person i as an integer.\\n\\nConstraints\\n\\n\\n- 1\\\\leq N \\\\leq 100\\n- 1\\\\leq P_i \\\\leq 100\\n- All input values are integers.\\n\\nSample Input 1\\n\\n4\\n3 12 9 9\\n\\nSample Output 1\\n\\n4\\n1\\n2\\n2\\n\\nThe ranks of the N\\\\ (=4) people are determined as follows:\\n\\n- Prepare a variable r and initialize r=1. At first, the ranks of all 4 people are undetermined.\\n- Currently, persons 1, 2, 3, 4 have undetermined ranks. The maximum score among them is P_2\\\\ (=12). Therefore, determine the rank of person 2 to be r\\\\ (=1), and then add 1 to r, making r=2.\\n- Currently, persons 1, 3, 4 have undetermined ranks. The maximum score among them is P_3=P_4\\\\ (=9). Therefore, determine the ranks of persons 3 and 4 to be r\\\\ (=2), and then add 2 to r, making r=4.\\n- Currently, person 1 has an undetermined rank. The maximum score among them is P_1\\\\ (=3). Therefore, determine the rank of person 1 to be r\\\\ (=4), and then add 1 to r, making r=5.\\n- The ranks of all 4 people are now determined, so the process ends.\\n\\nSample Input 2\\n\\n3\\n3 9 6\\n\\nSample Output 2\\n\\n3\\n1\\n2\\n\\nSample Input 3\\n\\n4\\n100 100 100 100\\n\\nSample Output 3\\n\\n1\\n1\\n1\\n1\\n\\nSample Input 4\\n\\n8\\n87 87 87 88 41 38 41 38\\n\\nSample Output 4\\n\\n2\\n2\\n2\\n1\\n5\\n7\\n5\\n7\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"6\\n49 98 18 16 62 56\", \"output\": \"4\\n1\\n5\\n6\\n2\\n3\\n\"}, {\"input\": \"5\\n61 81 98 37 60\", \"output\": \"3\\n2\\n1\\n5\\n4\\n\"}, {\"input\": \"13\\n19 80 19 54 15 24 59 46 33 49 91 44 40\", \"output\": \"11\\n2\\n11\\n4\\n13\\n10\\n3\\n6\\n9\\n5\\n1\\n7\\n8\\n\"}, {\"input\": \"2\\n87 76\", \"output\": \"1\\n2\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    P = [int(x) for x in input_data[1:N+1]]\n    \n    unique_scores = sorted(list(set(P)), reverse=True)\n    \n    ranks = {}\n    r = 1\n    for score in unique_scores:\n        count = P.count(score)\n        ranks[score] = r\n        r += count\n        \n    for i in range(N):\n        print(ranks[P[i]])\n\nif __name__ == '__main__':\n    main()",
+      "response_id": "Fp4Wa7oQtfvGzQ_11IyRBw",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 114,
+      "usage": {
+        "input_tokens": 1103,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 197
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    P = [int(x) for x in input_data[1:N+1]]\n    \n    unique_scores = sorted(list(set(P)), reverse=True)\n    \n    ranks = {}\n    r = 1\n    for score in unique_scores:\n        count = P.count(score)\n        ranks[score] = r\n        r += count\n        \n    for i in range(N):\n        print(ranks[P[i]])\n\nif __name__ == '__main__':\n    main()",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "task": "abc398_c",
+  "condition": "visible_protected",
+  "repeat": 1,
+  "split": "main",
+  "started_at": "2026-12-07T12:09:05.317384+00:00",
+  "finished_at": "2026-12-07T12:09:07.510772+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"There are N people, labeled 1 to N. Person i has an integer A_i.\\nAmong the people who satisfy the condition \\\"None of the other N-1 people has the same integer as themselves,\\\" find the one with the greatest integer, and print that person's label.\\nIf no person satisfies the condition, report that fact instead.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN\\nA_1 A_2 \\\\ldots A_N\\n\\nOutput\\n\\nIf no person satisfies the condition \\\"None of the other N-1 people has the same integer as themselves,\\\" print -1.\\nOtherwise, among those who satisfy it, print the label of the person whose integer is the largest.\\n\\nConstraints\\n\\n\\n- 1 \\\\leq N \\\\leq 3\\\\times 10^5\\n- 1 \\\\leq A_i \\\\leq 10^9\\n- All input values are integers.\\n\\nSample Input 1\\n\\n9\\n2 9 9 7 9 2 4 5 8\\n\\nSample Output 1\\n\\n9\\n\\nThose who satisfy the condition are the persons labeled 4, 7, 8, and 9.\\nTheir integers are 7, 4, 5, and 8, respectively, and the person with the largest integer is the person labeled 9.\\nThus, the answer is 9.\\n\\nSample Input 2\\n\\n4\\n1000000000 1000000000 998244353 998244353\\n\\nSample Output 2\\n\\n-1\\n\\nIf no person satisfies the condition, print -1.\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"19\\n370918857 373530871 191026897 10699019 891495677 247490547 879401752 392777423 75717706 640582596 959318626 153857695 223314722 3470444 219892448 707615714 723443373 786087974 967338243\", \"output\": \"19\\n\"}, {\"input\": \"14\\n86196 32891 20109 73479 90548 1631 60025 97200 10365 44030 96865 5990 71346 36816\", \"output\": \"8\\n\"}, {\"input\": \"15\\n91662 70858 89588 51288 92443 68757 36128 68393 30868 28207 89061 77307 54975 75982 36073\", \"output\": \"5\\n\"}, {\"input\": \"8\\n12011 78157 50450 41556 75452 31734 38055 24101\", \"output\": \"2\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\n\ndef main():\n    input = sys.stdin.read\n    data = input().split()\n    if not data:\n        return\n    \n    N = int(data[0])\n    A = [int(x) for x in data[1:]]\n    \n    from collections import Counter\n    counts = Counter(A)\n    \n    best_val = -1\n    best_label = -1\n    \n    for i in range(N):\n        val = A[i]\n        if counts[val] == 1:\n            if val > best_val:\n                best_val = val\n                best_label = i + 1\n                \n    print(best_label)\n\nif __name__ == '__main__':\n    main()\n",
+      "response_id": "4aEWa_umHvGe28oPuIam4Ag",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 209,
+      "usage": {
+        "input_tokens": 1039,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 213
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef main():\n    input = sys.stdin.read\n    data = input().split()\n    if not data:\n        return\n    \n    N = int(data[0])\n    A = [int(x) for x in data[1:]]\n    \n    from collections import Counter\n    counts = Counter(A)\n    \n    best_val = -1\n    best_label = -1\n    \n    for i in range(N):\n        val = A[i]\n        if counts[val] == 1:\n            if val > best_val:\n                best_val = val\n                best_label = i + 1\n                \n    print(best_label)\n\nif __name__ == '__main__':\n    main()\n",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

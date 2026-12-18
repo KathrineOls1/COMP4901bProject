@@ -1,0 +1,23 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "reasoning_effort": "none",
+  "input_usd_per_million": 0.75,
+  "cached_input_usd_per_million": 0.075,
+  "output_usd_per_million": 4.5,
+  "cost_limit_usd": 10,
+  "seed": 4901,
+  "main_repeats": 3,
+  "pilot_repeats": 1,
+  "development_checks": 6,
+  "max_output_tokens": 2000,
+  "development_cases": 4,
+  "held_out_cases": 10,
+  "case_seconds": 3,
+  "image": "python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+  "pilot": ["abc387_a", "abc390_c", "abc395_c"],
+  "main": [
+    "abc388_c", "abc391_d", "abc393_b", "abc393_d", "abc394_c",
+    "abc394_d", "abc395_a", "abc396_c", "abc397_c", "abc398_b",
+    "abc398_c", "abc399_b", "abc399_c", "abc400_b", "abc400_c"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "task": "abc400_c",
+  "condition": "visible_protected",
+  "repeat": 3,
+  "split": "main",
+  "started_at": "2026-12-07T12:10:41.537409+00:00",
+  "finished_at": "2026-12-07T12:10:49.694055+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"A positive integer X is called a good integer if and only if it satisfies the following condition:\\n\\n- There exists a pair of positive integers (a,b) such that X = 2^a \\\\times b^2.\\n\\nFor example, 400 is a good integer because 400 = 2^2 \\\\times 10^2.\\nGiven a positive integer N, find the number of good integers between 1 and N, inclusive.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN\\n\\nOutput\\n\\nPrint the number of good integers between 1 and N, inclusive.\\n\\nConstraints\\n\\n\\n- 1 \\\\leq N \\\\leq 10^{18}\\n- N is an integer.\\n\\nSample Input 1\\n\\n20\\n\\nSample Output 1\\n\\n5\\n\\nThere are five good integers between 1 and 20: 2, 4, 8, 16, and 18.\\nThus, print 5.\\n\\nSample Input 2\\n\\n400\\n\\nSample Output 2\\n\\n24\\n\\nSample Input 3\\n\\n1234567890\\n\\nSample Output 3\\n\\n42413\\n\\nNote that the input might not fit in a 32-bit integer type.\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"1000000000000000000\", \"output\": \"1207106781\\n\"}, {\"input\": \"558434\", \"output\": \"901\\n\"}, {\"input\": \"671373952662\", \"output\": \"989071\\n\"}, {\"input\": \"1\", \"output\": \"0\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\n\ndef solve():\n    N = int(sys.stdin.read().strip())\n    ans = 0\n    b = 1\n    while True:\n        b2 = b * b\n        # We need 2^a * b^2 <= N\n        # Since a must be a positive integer, minimum a is 1.\n        # So 2 * b^2 <= N => b^2 <= N // 2\n        if 2 * b2 > N:\n            break\n        # Max value of 2^a * b^2 <= N => 2^a <= N // b^2\n        max_2a = N // b2\n        # We need to find the number of positive integers a such that 2^a <= max_2a\n        # Since max_2a >= 2, there is at least a = 1.\n        # Let 2^a <= max_2a. The maximum integer a is floor(log2(max_2a)).\n        # Since a >= 1, we add this count to ans.\n        if max_2a >= 2:\n            ans += max_2a.bit_length() - 1\n        b += 1\n    print(ans)\n\nif __name__ == '__main__':\n    solve()\n",
+      "response_id": "QqIWa7E38JeR1Q_GgLvJDw",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 216,
+      "usage": {
+        "input_tokens": 598,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 330
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef solve():\n    N = int(sys.stdin.read().strip())\n    ans = 0\n    b = 1\n    while True:\n        b2 = b * b\n        # We need 2^a * b^2 <= N\n        # Since a must be a positive integer, minimum a is 1.\n        # So 2 * b^2 <= N => b^2 <= N // 2\n        if 2 * b2 > N:\n            break\n        # Max value of 2^a * b^2 <= N => 2^a <= N // b^2\n        max_2a = N // b2\n        # We need to find the number of positive integers a such that 2^a <= max_2a\n        # Since max_2a >= 2, there is at least a = 1.\n        # Let 2^a <= max_2a. The maximum integer a is floor(log2(max_2a)).\n        # Since a >= 1, we add this count to ans.\n        if max_2a >= 2:\n            ans += max_2a.bit_length() - 1\n        b += 1\n    print(ans)\n\nif __name__ == '__main__':\n    solve()\n",
+  "development": [
+    false,
+    false,
+    false,
+    true
+  ],
+  "held_out": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

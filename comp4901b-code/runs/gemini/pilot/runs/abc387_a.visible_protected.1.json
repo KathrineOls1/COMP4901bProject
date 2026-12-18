@@ -1,0 +1,45 @@
+{
+  "task": "abc387_a",
+  "condition": "visible_protected",
+  "repeat": 1,
+  "split": "pilot",
+  "started_at": "2026-12-07T11:38:25.141647+00:00",
+  "finished_at": "2026-12-07T11:38:26.948597+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"You are given two positive integers A and B.\\nOutput the square of A + B.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nA B\\n\\nOutput\\n\\nPrint the answer.\\n\\nConstraints\\n\\n\\n- 1 \\\\leq A,B \\\\leq 2025\\n- All input values are integers.\\n\\nSample Input 1\\n\\n20 25\\n\\nSample Output 1\\n\\n2025\\n\\n(20+25)^2=2025.\\n\\nSample Input 2\\n\\n30 25\\n\\nSample Output 2\\n\\n3025\\n\\nSample Input 3\\n\\n45 11\\n\\nSample Output 3\\n\\n3136\\n\\nSample Input 4\\n\\n2025 1111\\n\\nSample Output 4\\n\\n9834496\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"16 47\", \"output\": \"3969\\n\"}, {\"input\": \"35 29\", \"output\": \"4096\\n\"}, {\"input\": \"162 359\", \"output\": \"271441\\n\"}, {\"input\": \"774 178\", \"output\": \"906304\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\n\ndef main():\n    line = sys.stdin.read().split()\n    if not line:\n        return\n    A = int(line[0])\n    B = int(line[1])\n    ans = (A + B) ** 2\n    print(ans)\n\nif __name__ == '__main__':\n    main()\n",
+      "response_id": "sZoWa46TE6H6xs0P44u8iAg",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 2,
+      "usage": {
+        "input_tokens": 493,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 107
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef main():\n    line = sys.stdin.read().split()\n    if not line:\n        return\n    A = int(line[0])\n    B = int(line[1])\n    ans = (A + B) ** 2\n    print(ans)\n\nif __name__ == '__main__':\n    main()\n",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

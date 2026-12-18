@@ -1,0 +1,45 @@
+{
+  "task": "abc395_a",
+  "condition": "visible_protected",
+  "repeat": 3,
+  "split": "main",
+  "started_at": "2026-12-07T12:08:33.341206+00:00",
+  "finished_at": "2026-12-07T12:08:35.135340+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"You are given a positive integer N and a sequence of positive integers A = (A_1,A_2,\\\\dots,A_N) of length N.\\nDetermine whether A is strictly increasing, that is, whether A_i < A_{i+1} holds for every integer i with 1 \\\\leq i < N.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN\\nA_1 A_2 \\\\dots A_N\\n\\nOutput\\n\\nIf A is strictly increasing, print Yes; otherwise, print No.\\nThe judge is case-insensitive. For example, if the correct answer is Yes, any of yes, YES, and yEs will be accepted.\\n\\nConstraints\\n\\n\\n- 2 \\\\leq N \\\\leq 100\\n- 1 \\\\leq A_i \\\\leq 1000 \\\\ (1 \\\\leq i \\\\leq N)\\n- All input values are integers.\\n\\nSample Input 1\\n\\n3\\n1 2 5\\n\\nSample Output 1\\n\\nYes\\n\\nA_1 < A_2 and A_2 < A_3, so A is strictly increasing.\\n\\nSample Input 2\\n\\n3\\n3 9 5\\n\\nSample Output 2\\n\\nNo\\n\\nA_1 < A_2, but A_2 < A_3 does not hold, so A is not strictly increasing.\\n\\nSample Input 3\\n\\n10\\n1 1 2 3 5 8 13 21 34 55\\n\\nSample Output 3\\n\\nNo\\n\\nA_1 < A_2 does not hold, so A is not strictly increasing.\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"80\\n4 8 11 26 29 48 73 83 106 116 127 129 134 146 147 151 161 183 189 192 210 213 214 229 237 239 243 249 265 299 300 301 304 316 324 335 344 353 371 375 378 382 386 430 465 485 489 521 547 567 595 608 611 620 652 675 680 690 707 725 750 766 773 824 839 851 880 900 915 920 923 956 960 961 969 982 983 984 990 998\", \"output\": \"Yes\\n\"}, {\"input\": \"8\\n856 267 72 227 74 663 309 359\", \"output\": \"No\\n\"}, {\"input\": \"7\\n341 437 836 64 104 802 150\", \"output\": \"No\\n\"}, {\"input\": \"8\\n311 415 498 524 803 850 941 989\", \"output\": \"Yes\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n\n    for i in range(N - 1):\n        if A[i] >= A[i + 1]:\n            print(\"No\")\n            return\n    print(\"Yes\")\n\nif __name__ == '__main__':\n    main()\n",
+      "response_id": "waEWa_L2H9SN28oP_JnFoQM",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 201,
+      "usage": {
+        "input_tokens": 1022,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 152
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    N = int(input_data[0])\n    A = [int(x) for x in input_data[1:]]\n\n    for i in range(N - 1):\n        if A[i] >= A[i + 1]:\n            print(\"No\")\n            return\n    print(\"Yes\")\n\nif __name__ == '__main__':\n    main()\n",
+  "development": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "held_out": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

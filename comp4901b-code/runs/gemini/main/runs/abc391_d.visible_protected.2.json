@@ -1,0 +1,45 @@
+{
+  "task": "abc391_d",
+  "condition": "visible_protected",
+  "repeat": 2,
+  "split": "main",
+  "started_at": "2026-12-07T11:45:28.791955+00:00",
+  "finished_at": "2026-12-07T11:45:32.698518+00:00",
+  "steps": [
+    {
+      "turn": 0,
+      "prompt": "{\"problem\": \"There is a grid with 10^9 rows and W columns. The cell at the x-th column from the left and the y-th row from the bottom is denoted by (x,y).\\nThere are N blocks. Each block is a 1 \\\\times 1 square, and block i-th (1 \\\\leq i \\\\leq N) is located at cell (X_i,Y_i) at time 0.\\nAt times t=1,2,\\\\dots,10^{100}, the blocks are moved according to the following rules:\\n\\n- If the entire bottom row is filled with blocks, then all blocks in the bottom row are removed.\\n- For each remaining block, in order from bottom to top, perform the following:\\n- If the block is in the bottom row, or if there is a block in the cell immediately below it, do nothing.\\n- Otherwise, move the block one cell downward.\\n\\n\\n\\nYou are given Q queries. For the j-th query (1 \\\\leq j \\\\leq Q), answer whether block A_j exists at time T_j+0.5.\\n\\nInput\\n\\nThe input is given from Standard Input in the following format:\\nN W\\nX_1 Y_1\\nX_2 Y_2\\n\\\\vdots\\nX_N Y_N\\nQ\\nT_1 A_1\\nT_2 A_2\\n\\\\vdots\\nT_Q A_Q\\n\\nOutput\\n\\nPrint Q lines. The i-th line should contain Yes if block A_i exists at time T_i+0.5, and No otherwise.\\n\\nConstraints\\n\\n\\n- 1 \\\\leq N \\\\leq 2 \\\\times 10^5\\n- 1 \\\\leq W \\\\leq N\\n- 1 \\\\leq X_i \\\\leq W\\n- 1 \\\\leq Y_i \\\\leq 10^9\\n- (X_i,Y_i) \\\\neq (X_j,Y_j) if i \\\\neq j.\\n- 1 \\\\leq Q \\\\leq 2 \\\\times 10^5\\n- 1 \\\\leq T_j \\\\leq 10^9\\n- 1 \\\\leq A_j \\\\leq N\\n- All input values are integers.\\n\\nSample Input 1\\n\\n5 3\\n1 1\\n1 2\\n2 2\\n3 2\\n2 3\\n6\\n1 1\\n1 2\\n2 3\\n2 5\\n3 4\\n3 5\\n\\nSample Output 1\\n\\nYes\\nYes\\nNo\\nYes\\nNo\\nYes\\n\\nThe positions of the blocks change as follows: (\\\"時刻\\\" means \\\"time.\\\")\\n\\n\\n- Query 1: At time 1.5, block 1 exists, so the answer is Yes.\\n- Query 2: At time 1.5, block 2 exists, so the answer is Yes.\\n- Query 3: Block 3 disappears at time 2, so it does not exist at time 2.5, and the answer is No.\\n\\nSample Input 2\\n\\n3 2\\n1 1\\n2 1\\n1 2\\n4\\n1 1\\n1 2\\n1 3\\n2 3\\n\\nSample Output 2\\n\\nNo\\nNo\\nYes\\nYes\", \"development_checks_remaining\": 6, \"development_fixtures\": [{\"input\": \"9 2\\n1 25\\n2 24\\n1 47\\n1 29\\n2 20\\n2 25\\n1 34\\n2 29\\n2 22\\n10\\n35 2\\n48 4\\n28 4\\n28 4\\n34 3\\n15 6\\n1 5\\n25 9\\n34 8\\n1 5\", \"output\": \"No\\nNo\\nYes\\nYes\\nYes\\nYes\\nYes\\nYes\\nYes\\nYes\\n\"}, {\"input\": \"9 2\\n2 39\\n2 44\\n1 39\\n1 48\\n2 35\\n2 2\\n1 31\\n1 43\\n1 50\\n3\\n38 3\\n29 6\\n48 5\", \"output\": \"Yes\\nYes\\nNo\\n\"}, {\"input\": \"4 3\\n2 33\\n3 45\\n1 3\\n1 14\\n2\\n40 2\\n25 4\", \"output\": \"Yes\\nYes\\n\"}, {\"input\": \"1 1\\n1 16\\n7\\n17 1\\n20 1\\n31 1\\n13 1\\n47 1\\n18 1\\n40 1\", \"output\": \"No\\nNo\\nNo\\nYes\\nNo\\nNo\\nNo\\n\"}]}",
+      "action": "finish",
+      "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    \n    N = int(input_data[0])\n    W = int(input_data[1])\n    \n    idx = 2\n    initial_blocks = []\n    for i in range(N):\n        initial_blocks.append((int(input_data[idx]), int(input_data[idx+1]), i + 1))\n        idx += 2\n        \n    Q = int(input_data[idx])\n    idx += 1\n    \n    queries = []\n    for j in range(Q):\n        queries.append((int(input_data[idx]), int(input_data[idx+1]), j))\n        idx += 2\n        \n    initial_blocks.sort(key=lambda x: (x[0], x[1]))\n    \n    columns = [[] for _ in range(W + 1)]\n    for x, y, id in initial_blocks:\n        columns[x].append((y, id))\n        \n    blocks = {}\n    for x in range(1, W + 1):\n        col = columns[x]\n        col.sort()\n        for i, (y, id) in enumerate(col):\n            blocks[id] = {'x': x, 'y': y, 'id': id, 'orig_idx': i}\n            \n    events = []\n    for id in range(1, N + 1):\n        b = blocks[id]\n        if b['orig_idx'] > 0:\n            prev_id = col_blocks_by_orig[b['x']][b['orig_idx'] - 1]\n            # wait, let's group by columns and original indices\n            pass\n            \n    col_orig = [[] for _ in range(W + 1)]\n    for x in range(1, W + 1):\n        col = columns[x]\n        for y, id in col:\n            col_orig[x].append(id)\n            \n    for x in range(1, W + 1):\n        col = col_orig[x]\n        for i in range(len(col)):\n            id = col[i]\n            if i == 0:\n                # bottom-most block in column x\n                # Its target y is 1 + sum of sizes below? No, simulation.\n                pass\n            \n    # Let's write a proper simulation or event-driven model.\n    # Actually, blocks fall down. When all W columns have a block at height h, that row is cleared.\n    # But wait, blocks maintain their relative order in each column.\n    # When a block is removed, it disappears.\n    # Let's trace each block's lifecycle: birth (time 0), movements, and death.\n    # Since N <= 2e5, we can simulate the bottom row clears efficiently.\n    \n    # Wait, blocks in a column fall. A block's height at time t can be found if we know when rows are cleared.\n    # Notice that the bottom row clears whenever ALL columns have at least one block.\n    # When the bottom row clears, all blocks in it are removed, and all other blocks drop by 1.\n    # This means the ",
+      "response_id": "WZwWa5y6DN-G7M8P5uTU6Qs",
+      "model": "gemini-3.5-flash-lite",
+      "call_id": 52,
+      "usage": {
+        "input_tokens": 1351,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 816
+      }
+    }
+  ],
+  "solution": "import sys\n\ndef main():\n    input_data = sys.stdin.read().split()\n    if not input_data:\n        return\n    \n    N = int(input_data[0])\n    W = int(input_data[1])\n    \n    idx = 2\n    initial_blocks = []\n    for i in range(N):\n        initial_blocks.append((int(input_data[idx]), int(input_data[idx+1]), i + 1))\n        idx += 2\n        \n    Q = int(input_data[idx])\n    idx += 1\n    \n    queries = []\n    for j in range(Q):\n        queries.append((int(input_data[idx]), int(input_data[idx+1]), j))\n        idx += 2\n        \n    initial_blocks.sort(key=lambda x: (x[0], x[1]))\n    \n    columns = [[] for _ in range(W + 1)]\n    for x, y, id in initial_blocks:\n        columns[x].append((y, id))\n        \n    blocks = {}\n    for x in range(1, W + 1):\n        col = columns[x]\n        col.sort()\n        for i, (y, id) in enumerate(col):\n            blocks[id] = {'x': x, 'y': y, 'id': id, 'orig_idx': i}\n            \n    events = []\n    for id in range(1, N + 1):\n        b = blocks[id]\n        if b['orig_idx'] > 0:\n            prev_id = col_blocks_by_orig[b['x']][b['orig_idx'] - 1]\n            # wait, let's group by columns and original indices\n            pass\n            \n    col_orig = [[] for _ in range(W + 1)]\n    for x in range(1, W + 1):\n        col = columns[x]\n        for y, id in col:\n            col_orig[x].append(id)\n            \n    for x in range(1, W + 1):\n        col = col_orig[x]\n        for i in range(len(col)):\n            id = col[i]\n            if i == 0:\n                # bottom-most block in column x\n                # Its target y is 1 + sum of sizes below? No, simulation.\n                pass\n            \n    # Let's write a proper simulation or event-driven model.\n    # Actually, blocks fall down. When all W columns have a block at height h, that row is cleared.\n    # But wait, blocks maintain their relative order in each column.\n    # When a block is removed, it disappears.\n    # Let's trace each block's lifecycle: birth (time 0), movements, and death.\n    # Since N <= 2e5, we can simulate the bottom row clears efficiently.\n    \n    # Wait, blocks in a column fall. A block's height at time t can be found if we know when rows are cleared.\n    # Notice that the bottom row clears whenever ALL columns have at least one block.\n    # When the bottom row clears, all blocks in it are removed, and all other blocks drop by 1.\n    # This means the ",
+  "development": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "held_out": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ]
+}

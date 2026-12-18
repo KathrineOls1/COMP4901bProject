@@ -1,0 +1,1977 @@
+[
+  {
+    "status": "settled",
+    "estimated_usd": 0.0003885,
+    "usage": {
+      "input_tokens": 395,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 108
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.00042060000000000003,
+    "usage": {
+      "input_tokens": 502,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 108
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.00041539999999999996,
+    "usage": {
+      "input_tokens": 493,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 107
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012085,
+    "usage": {
+      "input_tokens": 845,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 382
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0013178,
+    "usage": {
+      "input_tokens": 1226,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 380
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0011295,
+    "usage": {
+      "input_tokens": 990,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 333
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008207,
+    "usage": {
+      "input_tokens": 944,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 215
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007135,
+    "usage": {
+      "input_tokens": 545,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 220
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007792000000000001,
+    "usage": {
+      "input_tokens": 764,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 220
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006266,
+    "usage": {
+      "input_tokens": 722,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006758,
+    "usage": {
+      "input_tokens": 886,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006485,
+    "usage": {
+      "input_tokens": 795,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063935
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006977000000000001,
+    "usage": {
+      "input_tokens": 959,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0061565
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006391,
+    "usage": {
+      "input_tokens": 722,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 169
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006895,
+    "usage": {
+      "input_tokens": 890,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 169
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000661,
+    "usage": {
+      "input_tokens": 795,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 169
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006485,
+    "usage": {
+      "input_tokens": 795,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063935
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006977000000000001,
+    "usage": {
+      "input_tokens": 959,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006266,
+    "usage": {
+      "input_tokens": 722,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063248
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006758,
+    "usage": {
+      "input_tokens": 886,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 164
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060092
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060092
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0035649,
+    "usage": {
+      "input_tokens": 858,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1323
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.005897
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0051501,
+    "usage": {
+      "input_tokens": 642,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1983
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060092
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060092
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060092
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060092
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0052149,
+    "usage": {
+      "input_tokens": 858,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1983
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0033851,
+    "usage": {
+      "input_tokens": 642,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1277
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.007307299999999999
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0055328999999999995,
+    "usage": {
+      "input_tokens": 1918,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1983
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.005897
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0028376,
+    "usage": {
+      "input_tokens": 642,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1058
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0017522,
+    "usage": {
+      "input_tokens": 1699,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 497
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0052149,
+    "usage": {
+      "input_tokens": 858,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1983
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.00039939999999999995,
+    "usage": {
+      "input_tokens": 948,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 46
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0004232,
+    "usage": {
+      "input_tokens": 994,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 50
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0025394000000000003,
+    "usage": {
+      "input_tokens": 998,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 896
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063245
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063245
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063245
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0039253000000000005,
+    "usage": {
+      "input_tokens": 1351,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1408
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063245
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063245
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063245
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063245
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0024453,
+    "usage": {
+      "input_tokens": 1351,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 816
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0061328
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0015344,
+    "usage": {
+      "input_tokens": 948,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 500
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0066455
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010416,
+    "usage": {
+      "input_tokens": 1447,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 243
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009647999999999999,
+    "usage": {
+      "input_tokens": 1191,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 243
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063403999999999995
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063403999999999995
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010322999999999999,
+    "usage": {
+      "input_tokens": 1191,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 270
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063806
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0013704000000000001,
+    "usage": {
+      "input_tokens": 1218,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 402
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.001045,
+    "usage": {
+      "input_tokens": 1350,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 256
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0061328
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012169000000000001,
+    "usage": {
+      "input_tokens": 948,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 373
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0064928
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0064928
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.004466,
+    "usage": {
+      "input_tokens": 1320,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1628
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0053628,
+    "usage": {
+      "input_tokens": 1351,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1983
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060631999999999995
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012182999999999999,
+    "usage": {
+      "input_tokens": 886,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 381
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010373,
+    "usage": {
+      "input_tokens": 666,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 335
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.00079,
+    "usage": {
+      "input_tokens": 1000,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 196
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060631999999999995
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012058,
+    "usage": {
+      "input_tokens": 886,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 376
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060631999999999995
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060631999999999995
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060631999999999995
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012008,
+    "usage": {
+      "input_tokens": 886,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 374
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006973,
+    "usage": {
+      "input_tokens": 666,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 199
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.006133100000000001
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007567,
+    "usage": {
+      "input_tokens": 864,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 199
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0059558
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0059558
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0011198,
+    "usage": {
+      "input_tokens": 666,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 368
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008424,
+    "usage": {
+      "input_tokens": 1033,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 213
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010655999999999999,
+    "usage": {
+      "input_tokens": 952,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 312
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060128000000000004
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060128000000000004
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060128000000000004
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0031395999999999998,
+    "usage": {
+      "input_tokens": 782,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1162
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0013404,
+    "usage": {
+      "input_tokens": 1943,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 303
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006696,
+    "usage": {
+      "input_tokens": 782,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 174
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0061052
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0014831,
+    "usage": {
+      "input_tokens": 952,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 479
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010706,
+    "usage": {
+      "input_tokens": 952,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 314
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0020220999999999998,
+    "usage": {
+      "input_tokens": 782,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 715
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010538,
+    "usage": {
+      "input_tokens": 1496,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 242
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009682,
+    "usage": {
+      "input_tokens": 669,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 307
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010603,
+    "usage": {
+      "input_tokens": 976,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 307
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009283,
+    "usage": {
+      "input_tokens": 836,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 271
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010283,
+    "usage": {
+      "input_tokens": 836,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 311
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.005956100000000001
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008632000000000001,
+    "usage": {
+      "input_tokens": 669,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 265
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009424,
+    "usage": {
+      "input_tokens": 933,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 265
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008832,
+    "usage": {
+      "input_tokens": 669,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 273
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0061778
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009647999999999999,
+    "usage": {
+      "input_tokens": 941,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 273
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060476
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010683,
+    "usage": {
+      "input_tokens": 836,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 327
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008034,
+    "usage": {
+      "input_tokens": 1103,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 189
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007564,
+    "usage": {
+      "input_tokens": 888,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 196
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008070999999999999,
+    "usage": {
+      "input_tokens": 1082,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 193
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008234,
+    "usage": {
+      "input_tokens": 1103,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 197
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007389,
+    "usage": {
+      "input_tokens": 888,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 189
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007955999999999999,
+    "usage": {
+      "input_tokens": 1077,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 189
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008209,
+    "usage": {
+      "input_tokens": 1103,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 196
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007389,
+    "usage": {
+      "input_tokens": 888,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 189
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0063431
+  },
+  {
+    "status": "rejected",
+    "estimated_usd": 0
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007955999999999999,
+    "usage": {
+      "input_tokens": 1077,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 189
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000591,
+    "usage": {
+      "input_tokens": 545,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 171
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005292000000000001,
+    "usage": {
+      "input_tokens": 464,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 156
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000576,
+    "usage": {
+      "input_tokens": 620,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 156
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.005773100000000001
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005617,
+    "usage": {
+      "input_tokens": 464,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 169
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006123999999999999,
+    "usage": {
+      "input_tokens": 633,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 169
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005867,
+    "usage": {
+      "input_tokens": 464,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 179
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006401,
+    "usage": {
+      "input_tokens": 642,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 179
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000581,
+    "usage": {
+      "input_tokens": 545,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 167
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000591,
+    "usage": {
+      "input_tokens": 545,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 171
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008182,
+    "usage": {
+      "input_tokens": 519,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 265
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008552000000000001,
+    "usage": {
+      "input_tokens": 784,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 248
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007757,
+    "usage": {
+      "input_tokens": 519,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 248
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008248,
+    "usage": {
+      "input_tokens": 766,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 238
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008032,
+    "usage": {
+      "input_tokens": 519,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 259
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008786,
+    "usage": {
+      "input_tokens": 612,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 278
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009011000000000001,
+    "usage": {
+      "input_tokens": 612,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 287
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007786000000000001,
+    "usage": {
+      "input_tokens": 612,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 238
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005766,
+    "usage": {
+      "input_tokens": 797,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 135
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006167999999999999,
+    "usage": {
+      "input_tokens": 931,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 135
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005494,
+    "usage": {
+      "input_tokens": 723,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 133
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005893,
+    "usage": {
+      "input_tokens": 856,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 133
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0062396000000000005
+  },
+  {
+    "status": "rejected",
+    "estimated_usd": 0
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005741,
+    "usage": {
+      "input_tokens": 797,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 134
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000614,
+    "usage": {
+      "input_tokens": 930,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 134
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005519,
+    "usage": {
+      "input_tokens": 723,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 134
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005918,
+    "usage": {
+      "input_tokens": 856,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 134
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007166000000000001,
+    "usage": {
+      "input_tokens": 797,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 191
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006385999999999999,
+    "usage": {
+      "input_tokens": 987,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 137
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005519,
+    "usage": {
+      "input_tokens": 723,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 134
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0061667
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0061667
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012527,
+    "usage": {
+      "input_tokens": 1359,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 338
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009662000000000001,
+    "usage": {
+      "input_tokens": 579,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 317
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.001061,
+    "usage": {
+      "input_tokens": 895,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 317
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009887000000000001,
+    "usage": {
+      "input_tokens": 579,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 326
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012002,
+    "usage": {
+      "input_tokens": 1359,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 317
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.001295,
+    "usage": {
+      "input_tokens": 1675,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 317
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0012527,
+    "usage": {
+      "input_tokens": 1359,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 338
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0013488,
+    "usage": {
+      "input_tokens": 1696,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 336
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009887000000000001,
+    "usage": {
+      "input_tokens": 579,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 326
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009693999999999999,
+    "usage": {
+      "input_tokens": 598,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 316
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0057905
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008158,
+    "usage": {
+      "input_tokens": 486,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 268
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060167
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000694,
+    "usage": {
+      "input_tokens": 680,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 196
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005813999999999999,
+    "usage": {
+      "input_tokens": 563,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 165
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006309,
+    "usage": {
+      "input_tokens": 728,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 165
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005139,
+    "usage": {
+      "input_tokens": 563,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 138
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000555,
+    "usage": {
+      "input_tokens": 700,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 138
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.000629,
+    "usage": {
+      "input_tokens": 680,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 170
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0058598
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005739,
+    "usage": {
+      "input_tokens": 563,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 162
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006225,
+    "usage": {
+      "input_tokens": 725,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 162
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006915,
+    "usage": {
+      "input_tokens": 680,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 195
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005443,
+    "usage": {
+      "input_tokens": 556,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 151
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.005975899999999999
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.005975899999999999
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.005975899999999999
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005896,
+    "usage": {
+      "input_tokens": 707,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 151
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0058418
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005493,
+    "usage": {
+      "input_tokens": 556,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 153
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005949,
+    "usage": {
+      "input_tokens": 708,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 153
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007640999999999999,
+    "usage": {
+      "input_tokens": 1022,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 183
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008187,
+    "usage": {
+      "input_tokens": 1204,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 183
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006890999999999999,
+    "usage": {
+      "input_tokens": 1022,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 153
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007297,
+    "usage": {
+      "input_tokens": 1174,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 151
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005493,
+    "usage": {
+      "input_tokens": 556,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 153
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005949,
+    "usage": {
+      "input_tokens": 708,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 153
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060248
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006865999999999999,
+    "usage": {
+      "input_tokens": 1022,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 152
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008392,
+    "usage": {
+      "input_tokens": 1039,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 211
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006964,
+    "usage": {
+      "input_tokens": 563,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 211
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0058847
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006914,
+    "usage": {
+      "input_tokens": 563,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 209
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008242000000000001,
+    "usage": {
+      "input_tokens": 1039,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 205
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006914,
+    "usage": {
+      "input_tokens": 563,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 209
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007541000000000001,
+    "usage": {
+      "input_tokens": 772,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 209
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0008442,
+    "usage": {
+      "input_tokens": 1039,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 213
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0043034,
+    "usage": {
+      "input_tokens": 753,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 1631
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009557999999999999,
+    "usage": {
+      "input_tokens": 486,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 324
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0060566000000000005
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0011752,
+    "usage": {
+      "input_tokens": 809,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 373
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0058643
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0058643
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010044,
+    "usage": {
+      "input_tokens": 598,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 330
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0057905
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0057905
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0010858,
+    "usage": {
+      "input_tokens": 486,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 376
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0009632999999999999,
+    "usage": {
+      "input_tokens": 861,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 282
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007226,
+    "usage": {
+      "input_tokens": 767,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 197
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0006246,
+    "usage": {
+      "input_tokens": 682,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 168
+    }
+  },
+  {
+    "status": "reserved",
+    "estimated_usd": 0.0059303
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0007912,
+    "usage": {
+      "input_tokens": 654,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 238
+    }
+  },
+  {
+    "status": "settled",
+    "estimated_usd": 0.0005794,
+    "usage": {
+      "input_tokens": 598,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 160
+    }
+  }
+]
